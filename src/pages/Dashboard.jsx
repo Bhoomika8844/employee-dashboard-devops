@@ -204,7 +204,7 @@ function Dashboard() {
         {/* Popup Form */}
         {showForm && (
           <div className="fixed inset-0 bg-black/50 flex justify-center items-center">
-            <div className="bg-white p-6 rounded-lg w-[400px]">
+            <div className="bg-white p-6 rounded-lg w-100">
               <h2 className="text-2xl font-bold mb-4">
                 {isEditing
                   ? "Edit Employee"
